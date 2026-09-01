@@ -7,7 +7,7 @@ Open Risk is occasionally publishing White Papers covering a range of topics aro
 
 ### Open Risk White Paper 20: _Connecting the Dots: Towards a Graph Calculus for Decentralized Social Networks_
 
-![Fediverse](https://www.openriskmanagement.com/wp-content/uploads/2024/02/fediverse.png"]
+![Fediverse](https://www.openriskmanagement.com/wp-content/uploads/2024/02/fediverse.png")
 
 [OpenRiskWP20_010926](OpenRiskWP20_010926.pdf)
 
