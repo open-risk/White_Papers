@@ -1,12 +1,21 @@
 ## Open Risk White Paper Collection (Mirror)
 
-Open Risk is occasionally publishing White Papers covering a range of topics around risk management and sustainable finance, both conceptual and technical (quantitative / development issues). 
-
-This repository is a **mirror** of the [Open Risk White Paper Collection](https://www.openriskmanagement.com/open-risk-white-papers/)
+Open Risk is occasionally publishing White Papers covering a range of topics around risk management and sustainable finance, both conceptual and technical (quantitative / development issues). This repository is a **mirror** of the [Open Risk White Paper Collection](https://www.openriskmanagement.com/open-risk-white-papers/)
 
 * We welcome external collaborators who are interested in the areas where Open Risk is active.
-* We welcome discussion / comments or other suggestions at the [dedicated Open Risk Commons area](https://www.openriskcommons.org/c/white-papers/20) or, if you prefer, on our [reddit sub](https://www.reddit.com/r/open_risk/) or on [mastodon](https://mastodon.social/deck/@openrisk).
+* We welcome discussion / comments or other suggestions at the [dedicated Open Risk Commons area](https://www.openriskcommons.org/c/white-papers/20) or, if you prefer, on our [reddit sub](https://www.reddit.com/r/open_risk/) or on [mastodon](https://mastodon.social/deck/@openrisk), or on [mu.social/bluesky](https://mu.social/profile/openrisk.eu)
 
+### Open Risk White Paper 20: _Connecting the Dots: Towards a Graph Calculus for Decentralized Social Networks_
+
+<img src="https://www.openriskmanagement.com/wp-content/uploads/2024/02/fediverse.png" width="350" />
+
+[OpenRiskWP20_010926](OpenRiskWP20_010926.pdf)
+
+In this White Paper we develop graph representations of decentralized (heterogeneous) Social Web net- works. We build primarily on the machinery of multilayer networks with their associated tensor representations. We expand on the specialized subclass of so-called layer-disjoint networks as they offer powerful tools for modeling complex online interactions of Actors within distinct Communities. We focus on the quantitative metrics and tools that can be expressed using such a framework, starting with basic build- ing blocks and establishing the practical correspondence between adjacency tensors and supra-adjacency matrices, culminating with a discussion of the construction and use of tensor graph Laplacians. These tools can on the one hand help ex-post empirical (statistical) work in analyzing the characteristics of current decentralized networks, on the other hand they enable ex-ante simulation and quantification of heterogeneous network properties and behavior.
+
+<br clear="all" />
+
+<hr>
 
 ### Open Risk White Paper 19: _Connecting the Dots: Accounting Graphs for Double and Quadruple-Entry Bookkeeping_
 
