@@ -21,7 +21,7 @@ We introduce ProcuraBERT, domain-specific BERT-type language models developed fo
 
 ### Open Risk White Paper 20: _Connecting the Dots: Towards a Graph Calculus for Decentralized Social Networks_
 
-![Fediverse](https://www.openriskmanagement.com/wp-content/uploads/2024/02/fediverse.png")
+![Fediverse](https://www.openriskmanagement.com/post-media/2024/02/fediverse.png")
 
 [OpenRiskWP20_010926](OpenRiskWP20_010926.pdf)
 
@@ -33,7 +33,7 @@ In this White Paper we develop graph representations of decentralized (heterogen
 
 ### Open Risk White Paper 19: _Connecting the Dots: Accounting Graphs for Double and Quadruple-Entry Bookkeeping_
 
-<img src="https://www.openriskmanagement.com/wp-content/uploads/2025/11/qeb_accounting_graph.png" width="350" />
+<img src="https://www.openriskmanagement.com/post-media/2025/11/qeb_accounting_graph.png" width="350" />
 
 [OpenRiskWP19_111125](OpenRiskWP19_111125.pdf)
 
@@ -45,7 +45,7 @@ We develop the concept of an accounting graph as an intuitive and flexible tool 
 
 ### Open Risk White Paper 18: _Sustainable Public Procurement. Part II: Making Use Of Environmentally Extended Input-Output Data_
 
-<img src="https://www.openriskmanagement.com/wp-content/uploads/2025/04/procurement_portfolio.png" width="350" />
+<img src="https://www.openriskmanagement.com/post-media/2025/04/procurement_portfolio.png" width="350" />
 
 [OpenRiskWP18_290925](OpenRiskWP18_290925.pdf)
 
@@ -57,7 +57,7 @@ Adopting Open Data and Open Source tools can be a catalyst in the sustainability
 
 ### Open Risk White Paper 17: _Sustainable Public Procurement. Part I: Emissions Attribution_
 
-<img src="https://www.openriskmanagement.com/wp-content/uploads/2025/04/procurement_portfolio.png" width="350" />
+<img src="https://www.openriskmanagement.com/post-media/2025/04/procurement_portfolio.png" width="350" />
 
 [OpenRiskWP17_040425](OpenRiskWP17_040425.pdf)
 
@@ -70,7 +70,7 @@ Public Procurement represents a major opportunity to catalyze the transition of 
 
 ### Open Risk White Paper 16: _Follow the Money: Random Walks on Supply and Use Graphs_
 
-<img src="https://www.openriskmanagement.com/wp-content/uploads/2025/03/Qupstream.png" width="350" />
+<img src="https://www.openriskmanagement.com/post-media/2025/03/Qupstream.png" width="350" />
 
 [OpenRiskWP16_161224](OpenRiskWP16_161224.pdf)
 
@@ -82,7 +82,7 @@ We explore how to organize Environmentally-Extended Input-Output frameworks (EEI
 
 ### Open Risk White Paper 15: _Connecting the Dots: Tensor Representations of ActivityPub Networks_
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2024/02/fediverse.png" width="350" />][30]
+[<img src="https://www.openriskmanagement.com/post-media/2024/02/fediverse.png" width="350" />][30]
 
 ([OpenRiskWP15_020224][29])
 
@@ -95,7 +95,7 @@ the characteristics of such networks, on the other they enable simulating and ex
 
 ### Open Risk White Paper 14: _energyLedger: Integrated energy accounting using relational databases_
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2023/05/energyLedger.png" width="350" />][28]
+[<img src="https://www.openriskmanagement.com/post-media/2023/05/energyLedger.png" width="350" />][28]
 
 ([OpenRiskWP14_190523][27])
 
@@ -109,7 +109,7 @@ In this Open Risk White Paper we demonstrate a concrete implementation of an int
 
 ([OpenRiskWP13_200323][25])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2019/11/federated_models.png" width="350" />][26]
+[<img src="https://www.openriskmanagement.com/post-media/2019/11/federated_models.png" width="350" />][26]
 
 In this Open Risk White Paper, the second of series focusing on Federated Credit Systems, we explore techniques for federated credit data analysis. Building on the first paper where we outlined the overall architecture, essential actors and information flows underlying various business models of credit provision, in this step we focus on the enabling arrangements and techniques for building Federated Credit Data Systems and enabling Federated Analysis. We start with a brief and non-technical description on privacy-preserving technologies, focusing on the special role of federated analysis within the spectrum of cryptographic approaches to multi-party computation. We then discuss generative processes of credit data that both motivate federated analysis uses cases and shape its specific characteristics in the context of the financial sector. We proceed to define the concept of a federated credit data system, with the federated master data table as an iconic outcome. Building on that layout we sketch how generic algorithms might be structured in a federated analysis context, giving examples from concentration risk analysis. We conclude with thoughts on the potential challenges to realize and benefit from federated systems in finance.
 
@@ -121,7 +121,7 @@ In this Open Risk White Paper, the second of series focusing on Federated Credit
 
 ([OpenRiskWP12_230922][23])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2022/09/Accounting_Balance.png" width="350" />][24]
+[<img src="https://www.openriskmanagement.com/post-media/2022/09/Accounting_Balance.png" width="350" />][24]
 
 We develop a conceptual framework for integrated accounting that produces (where possible) non-financial disclosures subject to the same double-entry balance constraints as those used to produce conventional financial statements and automatically ensures any additional conservation laws are satisfied. We identify the key ingredients required for such a rigorous integrated accounting framework, in terms of concepts, postulates and design choices. Our focus and concrete use case is built around energy accounting, keeping track on an entity’s detailed energy footprint (primary inputs, transformations and waste generation) as an extension of its standard financial accounting and reporting. The central tool is the use of multi-dimensional double-entry bookkeeping which tracks quantitative information characterizing economic objects beyond their monetary values. This choice ensures the enforcement of both classic balance constraints and any applicable energy conservation laws. Further tools and techniques concern the aggregation and reporting of dual (monetary and physical) dimensions of an entity’s accounting state. The framework is documented using mathematical notation.
 
@@ -133,7 +133,7 @@ We develop a conceptual framework for integrated accounting that produces (where
 
 ([OpenRiskWP11_021221][21])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2021/12/Planetary-Boundaries.png" width="350" />][22]
+[<img src="https://www.openriskmanagement.com/post-media/2021/12/Planetary-Boundaries.png" width="350" />][22]
 
 We develop an analytic framework that synthesizes current approaches to sustainable portfolio management in the context of addressing climate change. We discuss the different required information layers, approaches to emissions accounting, attribution and forward-looking limit frameworks implementing carbon budget constraints. The focus is on identifying the necessary ingredients for a coherent representation, recognizing that practical implementations require a large amount of specific detail.
 
@@ -145,7 +145,7 @@ We develop an analytic framework that synthesizes current approaches to sustaina
 
 ([OpenRiskWP10_300621][19])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2021/06/spatial_network.png" width="350" />][20]
+[<img src="https://www.openriskmanagement.com/post-media/2021/06/spatial_network.png" width="350" />][20]
 
 In this second Open Risk White Paper on Connecting the Dots we examine measures of concentration, diversity, inequality and sparsity in the context of economic systems represented as network (graph) structures. We adopt a stylized description of economies as property graphs and illustrate how relevant concepts can represented in this language. We explore in some detail data types representing economic network data and their statistical nature which is critical in their use in concentration analysis. We proceed to recast various known indexes drawn from distinct disciplines in a unified computational context.
 
@@ -157,7 +157,7 @@ In this second Open Risk White Paper on Connecting the Dots we examine measures 
   
 ([OpenRiskWP09_301020][16])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2020/11/bank_unbundled.png" width="350" />][17]
+[<img src="https://www.openriskmanagement.com/post-media/2020/11/bank_unbundled.png" width="350" />][17]
 
 In this (the first of series of three) white paper, we introduce and explore the concept of federated credit systems. We review the rapidly developing fields of Federated Analysis and Federated Learning as already actively studied in the domains of medicine and consumer computing devices. This forms the backdrop for understanding the potential and challenges of applying similar concepts in finance and more particular credit provision. The context of modern banking is substantially different from the above mentioned use cases. Understanding and shaping federated information systems to cater to its unique features and constraints (key added value, competitive landscape, regulatory frameworks) will help accelerate the adoption of new designs. Towards that purpose we construct a framework that conceptually unbundles the complex operation that is modern credit provision. We introduce a number of fundamental business entities (sub-units) and their associated functions and discuss the underlying business models. We discuss, in particular, how and why they exchange data and metrics and the key risk management challenges of each. Finally, we sketch current architectures for credit information sharing with an overture to the new possibilities opening up with federation architectures.
 
@@ -169,7 +169,7 @@ In this (the first of series of three) white paper, we introduce and explore the
   
 ([OpenRiskWP08_131219][1])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2019/12/econ_network.png" alt="" class="alignleft size-medium wp-image-3416" width="300" srcset="https://www.openriskmanagement.com/wp-content/uploads/2019/12/econ_network.png 524w, https://www.openriskmanagement.com/wp-content/uploads/2019/12/econ_network-300x295.png 300w" sizes="(max-width: 524px) 100vw, 524px" />][2]
+[<img src="https://www.openriskmanagement.com/post-media/2019/12/econ_network.png" alt="" class="alignleft size-medium wp-image-3416" width="300" srcset="https://www.openriskmanagement.com/post-media/2019/12/econ_network.png 524w, https://www.openriskmanagement.com/post-media/2019/12/econ_network-300x295.png 300w" sizes="(max-width: 524px) 100vw, 524px" />][2]
 
 We develop a quantitative framework that approaches economic networks from the point of view of contractual relationships between agents (and the interdependencies those generate). The representation of agent properties, transactions and contracts is done in the context of a property graph. A typical use case for the proposed framework is the study of credit networks.
 
@@ -181,7 +181,7 @@ We develop a quantitative framework that approaches economic networks from the p
 
 ([OpenRiskWP07_022616][3])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2016/02/npl_plot-300x166.png" alt="Risk capital for non-performing loans" class="alignleft size-medium wp-image-2116" width="300" height="166" srcset="https://www.openriskmanagement.com/wp-content/uploads/2016/02/npl_plot-300x166.png 300w, https://www.openriskmanagement.com/wp-content/uploads/2016/02/npl_plot-768x424.png 768w, https://www.openriskmanagement.com/wp-content/uploads/2016/02/npl_plot.png 856w" sizes="(max-width: 300px) 100vw, 300px" />][4]
+[<img src="https://www.openriskmanagement.com/post-media/2016/02/npl_plot-300x166.png" alt="Risk capital for non-performing loans" class="alignleft size-medium wp-image-2116" width="300" height="166" srcset="https://www.openriskmanagement.com/post-media/2016/02/npl_plot-300x166.png 300w, https://www.openriskmanagement.com/post-media/2016/02/npl_plot-768x424.png 768w, https://www.openriskmanagement.com/post-media/2016/02/npl_plot.png 856w" sizes="(max-width: 300px) 100vw, 300px" />][4]
 
 We develop a conceptual framework for risk capital calculation for portfolios of non-performing loans. In general banking practice, loans that pass a threshold of delinquency are declared non-performing and are provisioned. Yet there is a residual risk that the provisioning is not sufficient. This risk must be covered by capital buffers. The literature for risk capital requirements for NPL portfolios is very limited, which implies that Stress Testing and Internal Capital Adequacy Assessment (ICAAP) requirements for non-performing loans are harder to meet. Our framework builds on tools used in portfolio credit risk modeling and provides a structured approach to address the risk profile that is specific to non-performing loans.
 
@@ -193,7 +193,7 @@ We develop a conceptual framework for risk capital calculation for portfolios of
 
 ([OpenRiskWP06_012116][5])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2016/01/FX_volatility-300x225.png" alt="" class="alignleft size-medium wp-image-1901" width="300" height="225" srcset="https://www.openriskmanagement.com/wp-content/uploads/2016/01/FX_volatility-300x225.png 300w, https://www.openriskmanagement.com/wp-content/uploads/2016/01/FX_volatility-768x576.png 768w, https://www.openriskmanagement.com/wp-content/uploads/2016/01/FX_volatility.png 800w" sizes="(max-width: 300px) 100vw, 300px" />][6]
+[<img src="https://www.openriskmanagement.com/post-media/2016/01/FX_volatility-300x225.png" alt="" class="alignleft size-medium wp-image-1901" width="300" height="225" srcset="https://www.openriskmanagement.com/post-media/2016/01/FX_volatility-300x225.png 300w, https://www.openriskmanagement.com/post-media/2016/01/FX_volatility-768x576.png 768w, https://www.openriskmanagement.com/post-media/2016/01/FX_volatility.png 800w" sizes="(max-width: 300px) 100vw, 300px" />][6]
 
 We develop a simple methodology for stress testing portfolios of credit instruments classified as _foreign exchange lending_. Loans whose repayment schedule is denominated in a currency other that that of the borrower’s domestic currency are commonly seen in many jurisdictions and have a risk profile that is considerably more complicated than domestic currency loans. Yet the literature for credit risk assessment and stress testing of portfolios of such loans is very limited, which means that _Stress Testing and Internal Capital Adequacy Assessment (ICAAP)_ requirements are harder to meet. Our methodology builds on existing standard tools used in portfolio credit risk modeling and enables obtaining insights into the additional risk factors embedded in foreign currency lending.
 
@@ -205,7 +205,7 @@ We develop a simple methodology for stress testing portfolios of credit instrume
 
 ([OpenRiskWP05_010916][7])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2016/01/bmc-300x202.png" alt="" class="size-medium wp-image-1858" width="300" height="202" srcset="https://www.openriskmanagement.com/wp-content/uploads/2016/01/bmc-300x202.png 300w, https://www.openriskmanagement.com/wp-content/uploads/2016/01/bmc.png 664w" sizes="(max-width: 300px) 100vw, 300px" />][8]<figcaption id="caption-attachment-1858" class="wp-caption-text">The Business Model Canvas</figcaption></figure> 
+[<img src="https://www.openriskmanagement.com/post-media/2016/01/bmc-300x202.png" alt="" class="size-medium wp-image-1858" width="300" height="202" srcset="https://www.openriskmanagement.com/post-media/2016/01/bmc-300x202.png 300w, https://www.openriskmanagement.com/post-media/2016/01/bmc.png 664w" sizes="(max-width: 300px) 100vw, 300px" />][8]<figcaption id="caption-attachment-1858" class="wp-caption-text">The Business Model Canvas</figcaption></figure> 
 
 We develop an analytical framework for the systematic _identification_ of business model risks. The framework utilizes as a starting point a simplified business model schema known as the Business Model Canvas. We review each one of the elements of the schema in turn, identifying the main risk characteristics associated with each.
 
@@ -217,7 +217,7 @@ We develop an analytical framework for the systematic _identification_ of busine
 
 ([OpenRiskWP04_061415][9])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2015/06/turing-300x154.png" alt="" class="alignleft size-medium wp-image-1614" width="300" height="154" srcset="https://www.openriskmanagement.com/wp-content/uploads/2015/06/turing-300x154.png 300w, https://www.openriskmanagement.com/wp-content/uploads/2015/06/turing-1024x526.png 1024w" sizes="(max-width: 300px) 100vw, 300px" />][10]
+[<img src="https://www.openriskmanagement.com/post-media/2015/06/turing-300x154.png" alt="" class="alignleft size-medium wp-image-1614" width="300" height="154" srcset="https://www.openriskmanagement.com/post-media/2015/06/turing-300x154.png 300w, https://www.openriskmanagement.com/post-media/2015/06/turing-1024x526.png 1024w" sizes="(max-width: 300px) 100vw, 300px" />][10]
 
 We develop a taxonomy for risk models that aims to support an open source risk models framework. The proposal builds on and extends some commonly used risk taxonomies within financial services firms but introduces some significant new elements.
 
@@ -231,7 +231,7 @@ We first review the motivation for risk taxonomies, the concepts and tools that 
 
 ([OpenRiskWP03_053115][11])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2016/01/linked_models-300x200.png" alt="" class="alignleft size-medium wp-image-1952" width="300" height="200" srcset="https://www.openriskmanagement.com/wp-content/uploads/2016/01/linked_models-300x200.png 300w, https://www.openriskmanagement.com/wp-content/uploads/2016/01/linked_models-768x512.png 768w, https://www.openriskmanagement.com/wp-content/uploads/2016/01/linked_models.png 963w" sizes="(max-width: 300px) 100vw, 300px" />][12]
+[<img src="https://www.openriskmanagement.com/post-media/2016/01/linked_models-300x200.png" alt="" class="alignleft size-medium wp-image-1952" width="300" height="200" srcset="https://www.openriskmanagement.com/post-media/2016/01/linked_models-300x200.png 300w, https://www.openriskmanagement.com/post-media/2016/01/linked_models-768x512.png 768w, https://www.openriskmanagement.com/post-media/2016/01/linked_models.png 963w" sizes="(max-width: 300px) 100vw, 300px" />][12]
 
 We develop a proposal for an open source application programming interface (API) that allows for the distributed development, deployment and use of financial risk models. The proposal aims to explore the following key question: how to integrate in a robust and trustworthy manner diverse risk modeling and risk data resources, contributed by multiple authors, using different technologies, and which very likely will evolve over time.
 
@@ -245,7 +245,7 @@ For definiteness, we illustrate the concept with an open source implementation t
 
 ([OpenRiskWP02_040815][13])
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2016/02/capital_ratio-300x225.jpeg" alt="" class="alignleft size-medium wp-image-2634" width="300" height="225" srcset="https://www.openriskmanagement.com/wp-content/uploads/2016/02/capital_ratio-300x225.jpeg 300w, https://www.openriskmanagement.com/wp-content/uploads/2016/02/capital_ratio-768x576.jpeg 768w, https://www.openriskmanagement.com/wp-content/uploads/2016/02/capital_ratio.jpeg 800w" sizes="(max-width: 300px) 100vw, 300px" />][14]
+[<img src="https://www.openriskmanagement.com/post-media/2016/02/capital_ratio-300x225.jpeg" alt="" class="alignleft size-medium wp-image-2634" width="300" height="225" srcset="https://www.openriskmanagement.com/post-media/2016/02/capital_ratio-300x225.jpeg 300w, https://www.openriskmanagement.com/post-media/2016/02/capital_ratio-768x576.jpeg 768w, https://www.openriskmanagement.com/post-media/2016/02/capital_ratio.jpeg 800w" sizes="(max-width: 300px) 100vw, 300px" />][14]
 
 We review the structure of economic capital frameworks commonly used within financial institutions and identify why the derived capital metrics do not explicitly address the needs for maintaining ongoing confidence on the soundness of the firm. In the follow up to the financial crisis the need for more explicit such tests has been highlighted by regulatory stress testing methodologies.
 
@@ -269,13 +269,13 @@ We review the definitions of widely used concentration metrics such as the conce
 
 [Presentation](IO2025_Presentation.pdf) given at the 16th Input-Output Workshop, March 27st 2025, Groningen, Netherlands. We discuss how Supply and Use tables can be mapped naturally into Bipartite Graph Networks (in various Open and Closed economy configurations).
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2024/12/sut_graph.png" width="300"/>]
+[<img src="https://www.openriskmanagement.com/post-media/2024/12/sut_graph.png" width="300"/>]
 
 <hr>
 
 ### IO Workshop 2024: EEIO in Sustainable Finance - Challenges and Opportunities
 
-[<img src="https://www.openriskmanagement.com/wp-content/uploads/2024/06/NGFS_Scenarios_II.png" width="300"/>][32]
+[<img src="https://www.openriskmanagement.com/post-media/2024/06/NGFS_Scenarios_II.png" width="300"/>][32]
 
 *EEIO in Sustainable Finance: Challenges and Opportunities*
 
@@ -291,34 +291,34 @@ We review the definitions of widely used concentration metrics such as the conce
 
 
 [1]: OpenRiskWP08_131219.pdf
-[2]: https://www.openriskmanagement.com/wp-content/uploads/2019/12/econ_network.png
+[2]: https://www.openriskmanagement.com/post-media/2019/12/econ_network.png
 [3]: OpenRiskWP07_022616.pdf
-[4]: https://www.openriskmanagement.com/wp-content/uploads/2016/02/npl_plot.png
+[4]: https://www.openriskmanagement.com/post-media/2016/02/npl_plot.png
 [5]: OpenRiskWP06_012116.pdf
-[6]: https://www.openriskmanagement.com/wp-content/uploads/2016/01/FX_volatility.png
+[6]: https://www.openriskmanagement.com/post-media/2016/01/FX_volatility.png
 [7]: OpenRiskWP05_010916.pdf
-[8]: https://www.openriskmanagement.com/wp-content/uploads/2016/01/bmc.png
+[8]: https://www.openriskmanagement.com/post-media/2016/01/bmc.png
 [9]: OpenRiskWP04_061415.pdf
-[10]: https://www.openriskmanagement.com/wp-content/uploads/2015/06/turing.png
+[10]: https://www.openriskmanagement.com/post-media/2015/06/turing.png
 [11]: OpenRiskWP03_053115.pdf
-[12]: https://www.openriskmanagement.com/wp-content/uploads/2016/01/linked_models.png
+[12]: https://www.openriskmanagement.com/post-media/2016/01/linked_models.png
 [13]: OpenRiskWP02_040815.pdf
-[14]: https://www.openriskmanagement.com/wp-content/uploads/2016/02/capital_ratio.jpeg
+[14]: https://www.openriskmanagement.com/post-media/2016/02/capital_ratio.jpeg
 [15]: OpenRiskWP01_032705.pdf
 [16]: OpenRiskWP09_301020.pdf
-[17]: https://www.openriskmanagement.com/wp-content/uploads/2020/11/bank_unbundled.png
+[17]: https://www.openriskmanagement.com/post-media/2020/11/bank_unbundled.png
 [18]: TopQuants2015.pdf
 [19]: OpenRiskWP10_300621.pdf
-[20]: https://www.openriskmanagement.com/wp-content/uploads/2021/06/spatial_network.png
+[20]: https://www.openriskmanagement.com/post-media/2021/06/spatial_network.png
 [21]: OpenRiskWP11_021221.pdf
-[22]: https://www.openriskmanagement.com/wp-content/uploads/2021/12/Planetary-Boundaries.png
+[22]: https://www.openriskmanagement.com/post-media/2021/12/Planetary-Boundaries.png
 [23]: OpenRiskWP12_230922.pdf
-[24]: https://www.openriskmanagement.com/wp-content/uploads/2021/12/Planetary-Boundaries.png
+[24]: https://www.openriskmanagement.com/post-media/2021/12/Planetary-Boundaries.png
 [25]: OpenRiskWP13_200323.pdf
-[26]: https://www.openriskmanagement.com/wp-content/uploads/2019/11/federated_models.png
+[26]: https://www.openriskmanagement.com/post-media/2019/11/federated_models.png
 [27]: OpenRiskWP14_190523.pdf
-[28]: https://www.openriskmanagement.com/wp-content/uploads/2023/05/energyLedger.png
+[28]: https://www.openriskmanagement.com/post-media/2023/05/energyLedger.png
 [29]: OpenRiskWP15_020224.pdf
-[30]: https://www.openriskmanagement.com/wp-content/uploads/2024/02/fediverse.png
+[30]: https://www.openriskmanagement.com/post-media/2024/02/fediverse.png
 [31]: IO2024_Presentation.pdf
-[32]: https://www.openriskmanagement.com/wp-content/uploads/2024/06/NGFS_Scenarios_II.png
+[32]: https://www.openriskmanagement.com/post-media/2024/06/NGFS_Scenarios_II.png
