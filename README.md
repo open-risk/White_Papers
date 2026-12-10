@@ -5,6 +5,20 @@ Open Risk is occasionally publishing White Papers covering a range of topics aro
 * We welcome external collaborators who are interested in the areas where Open Risk is active.
 * We welcome discussion / comments or other suggestions at the [dedicated Open Risk Commons area](https://www.openriskcommons.org/c/white-papers/20) or, if you prefer, on our [reddit sub](https://www.reddit.com/r/open_risk/) or on [mastodon](https://mastodon.social/deck/@openrisk), or on [mu.social/bluesky](https://mu.social/profile/openrisk.eu)
 
+
+### Open Risk White Paper 21: _Sustainable Public Procurement: ProcuraBERT - Domain-adaptation of bidirectional transformer encoders for procurement texts_
+
+![Loss Function](https://www.openriskmanagement.com/post-media/2026/12/pretrain.png")
+
+[OpenRiskWP21_101226](OpenRiskWP21_101226.pdf)
+
+We introduce ProcuraBERT, domain-specific BERT-type language models developed for text-related applications in the field of procurement, in particular public procurement. We investigate a specific domain adaptation of modern BERT encoders using different pre-trained BERT encoder models as base. The domain adaptation rests on an extensive corpus of procurement related data set that we construct from the European TED Open Data platform for public procurement. An important intermediate step towards constructing this training corpus is the translation from official EU languages into English using the suite of EuroLLM models. We further pre-train NeoBERT and ModernBERT encoders on the TED data using the masked language modeling objective. We find that these models benefit from further pre-training and domain adaptation in the public procurement domain, showing material improvement compared to base models when validating on holdout TED public procurement datasets. Such domain adapted BERT models can be further fine-tuned and/or used as components in a variety of downstream, procurement related tasks. These domain-adapted models are released publicly under the corresponding licenses of the base models.
+
+<br clear="all" />
+
+<hr>
+
+
 ### Open Risk White Paper 20: _Connecting the Dots: Towards a Graph Calculus for Decentralized Social Networks_
 
 ![Fediverse](https://www.openriskmanagement.com/wp-content/uploads/2024/02/fediverse.png")
