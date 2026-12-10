@@ -8,7 +8,8 @@ Open Risk is occasionally publishing White Papers covering a range of topics aro
 
 ### Open Risk White Paper 21: _Sustainable Public Procurement: ProcuraBERT - Domain-adaptation of bidirectional transformer encoders for procurement texts_
 
-![Loss Function](https://www.openriskmanagement.com/post-media/2026/12/pretrain.png")
+
+<img src="https://www.openriskmanagement.com/post-media/2026/12/pretrain.png" width="350" />
 
 [OpenRiskWP21_101226](OpenRiskWP21_101226.pdf)
 
@@ -21,7 +22,8 @@ We introduce ProcuraBERT, domain-specific BERT-type language models developed fo
 
 ### Open Risk White Paper 20: _Connecting the Dots: Towards a Graph Calculus for Decentralized Social Networks_
 
-![Fediverse](https://www.openriskmanagement.com/post-media/2024/02/fediverse.png")
+
+<img src="https://www.openriskmanagement.com/post-media/2024/02/fediverse.png" width="350" />
 
 [OpenRiskWP20_010926](OpenRiskWP20_010926.pdf)
 
